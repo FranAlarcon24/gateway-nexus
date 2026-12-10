@@ -12,6 +12,8 @@ API gateway de Nexo (Caso 1 · Nexus Retail). En EP3 queda detrás de Caddy (`ed
 | `POST /api/predict` | `dominio:8000` o `dominio2:8000` → `POST /predicciones` |
 | `GET /api/predicciones/{id}` | `campanas:8090/api/campanas/jobs/{id}` |
 | `POST /api/campanas/{usuario}` | `campanas:8090/api/campanas/{usuario}` |
+| `GET /api/metricas` | `campanas:8090/api/metricas` (métricas operativas) |
+| `POST /api/metricas/recomendaciones` | `campanas:8090/api/metricas/recomendaciones` |
 | `GET /docs` | `campanas:8090/docs` (OpenAPI) |
 | `/` | `front:8000` |
 | `/api/dominio/...` | `dominio:8000` o `dominio2:8000`, round-robin |
