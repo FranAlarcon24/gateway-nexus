@@ -58,6 +58,8 @@ ruta "POST /api/predict"            dominio  "/predicciones"               -X PO
 ruta "GET /api/predicciones/{id}"   campanas "/api/campanas/jobs/abc-123"  "${K[@]}" "$URL/api/predicciones/abc-123"
 ruta "POST /api/campanas/{usuario}" campanas "/api/campanas/U100000"       -X POST "${K[@]}" "$URL/api/campanas/U100000"
 ruta "GET /docs"                    campanas "/docs"                       "$URL/docs"
+ruta "GET /api/metricas"            campanas "/api/metricas?horas=6"       "${K[@]}" "$URL/api/metricas?horas=6"
+ruta "POST /api/metricas/recomendaciones" campanas "/api/metricas/recomendaciones" -X POST "${K[@]}" -d '{}' "$URL/api/metricas/recomendaciones"
 ruta "GET /openapi.json"            campanas "/openapi.json"               "$URL/openapi.json"
 ruta "GET /api/dominio/usuarios"    dominio  "/usuarios"                   "${K[@]}" "$URL/api/dominio/usuarios"
 

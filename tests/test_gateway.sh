@@ -44,6 +44,7 @@ json_detail "401"
 revisar "POST /api/predict con clave incorrecta" 401 "$(codigo -X POST -H 'X-API-Key: clave-incorrecta-000000' "$URL/api/predict")"
 revisar "GET /api/predicciones/abc sin clave" 401 "$(codigo "$URL/api/predicciones/abc")"
 revisar "POST /api/campanas/U1 sin clave" 401 "$(codigo -X POST "$URL/api/campanas/U1")"
+revisar "GET /api/metricas sin clave" 401 "$(codigo "$URL/api/metricas")"
 c=$(codigo -X POST -H "X-API-Key: $CLAVE" "$URL/api/predict"); [ "$c" != 401 ] && echo "OK    con clave correcta pasa al servicio ($c)" || { echo "FALLA rechazó la clave correcta"; FALLOS=$((FALLOS + 1)); }
 
 echo "== 413 (test propio): cuerpo mayor a 1 MB"
